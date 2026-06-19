@@ -1,0 +1,80 @@
+body{
+    margin: 0;
+    background-color: #0F172A;
+}
+
+.painel-topo{
+    width: 30%;
+    max-width: 60%;
+    background-color: #1E293B;
+    padding: 20px 0px 20px;
+    margin: 15px auto;
+
+    border-radius: 10px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 40px;    
+    color: #F8FAFC;
+}
+
+    .painel-topo__autor{
+        display: flex;
+        font-size: 20px;
+        justify-content: center;
+        color: #F8FAFC;
+    }
+
+.painel-central__wrapper{
+    border-style: solid;
+    border-color: #1E293B;
+    border-width: 5px ;
+    width: 60%;
+    max-width: 90%;
+    height: 30;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    flex-direction: column;
+    margin-top: 6%;
+    gap: 30px;
+    padding: 40px 0 20px;
+    border-radius: 10px;
+
+}
+
+    .painel-central__wrapperLampadas{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        
+    }
+
+        .painel-central__lampada{
+            padding: 0px 10px;
+        }
+
+    .painel-central__wrapperBotoes{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+
+    .painel-central__wrapperBotoes{
+        gap: 10px;
+    }
+
+        .painel-central__button{
+            padding: 5px 5px 5px 5px;
+            font-size: 30px;
+            background-color: #1E293B;
+            color: #F8FAFC;
+            border-color: #F8FAFC;
+            border-radius: 2px;
+            border-radius: 10px;
+        }
